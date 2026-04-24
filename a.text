@@ -1,0 +1,24 @@
+============================================================
+PHANTOM TROUPE NETWORK ANALYSIS - STRATEGY
+============================================================
+
+1. MST ALGORITHM
+- Algorithm: Kruskal’s Algorithm.
+- Why: It is efficient for sparse graphs and easy to implement with Union-Find.
+- Efficiency: I used "Union-Find" with Path Compression to ensure the system stays fast even when connections change.
+
+2. OPTIMIZATION STRATEGY
+- Real-time Updates: The MST is automatically recalculated only when the graph changes (Add/Remove/Update).
+- Smart Filtering: The system removes "Cursed" edges before starting the calculation to save processing time.
+- Visuals: Used SVG for smooth and lightweight graph rendering.
+
+3. ANOMALY DETECTION (Cursed Edge Logic)
+- Cursed Edge: Any edge with a weight of 0 or less. These are strictly excluded from the MST to prevent system collapse.
+- Suspicious Edges: Any weight over 20 (system limit).
+- Statistical Outlier: Uses a "Mean + 2x Standard Deviation" formula to detect weights that are unusually high compared to others.
+
+4. HOW TO USE
+- Controls: Use the side panel to add, remove, or update connections.
+- Inspection: Click any edge to see its weight and why it is flagged (if suspicious).
+- MST: The golden lines represent the most efficient network path.
+
